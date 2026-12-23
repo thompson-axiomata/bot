@@ -1,3 +1,21 @@
+## Building Topology Ontology (BOT) · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#bot-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/bot/) · [Publisher resource](https://w3c-lbd-cg.github.io/bot/)
+
+Locate a space on a storey and compare spatial containment with equipment connectivity.
+
+```mermaid
+flowchart LR
+    A["Building"] -->|"contains"| B["Storey"]
+    B -->|"contains"| C["Space"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [w3c-lbd-cg/bot](https://github.com/w3c-lbd-cg/bot) at [`43e6432dc4`](https://github.com/w3c-lbd-cg/bot/commit/43e6432dc4320274e2022b7d94d1cc7ecce8009f). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 # BOT: Building Topology Ontology 
 ![](https://github.com/w3c-lbd-cg/bot/workflows/CI/badge.svg)
 
