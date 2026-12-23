@@ -1,6 +1,8 @@
 ## Building Topology Ontology (BOT) · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#bot-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/bot/) · [Publisher resource](https://w3c-lbd-cg.github.io/bot/)
+[Explore Building Topology Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#bot-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#bot-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/bot/) · [Publisher resource](https://w3c-lbd-cg.github.io/bot/)
+
+0.3.2 · 2020-09-18 · W3C Linked Building Data Community Group. BOT vocabulary from the community group. [Publisher source](https://w3c-lbd-cg.github.io/bot/bot.ttl)
 
 Locate a space on a storey and compare spatial containment with equipment connectivity.
 
