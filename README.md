@@ -1,6 +1,8 @@
 # BOT: Building Topology Ontology 
 ![](https://github.com/w3c-lbd-cg/bot/workflows/CI/badge.svg)
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## BOT in the literature
 
 ### Reference publication
