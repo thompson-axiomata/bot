@@ -1,8 +1,12 @@
-## Building Topology Ontology (BOT) · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Building Topology Ontology (BOT) · Independent study guide
 
 [Explore Building Topology Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#bot-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#bot-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/bot/) · [Publisher resource](https://w3c-lbd-cg.github.io/bot/)
 
 0.3.2 · 2020-09-18 · W3C Linked Building Data Community Group. BOT vocabulary from the community group. [Publisher source](https://w3c-lbd-cg.github.io/bot/bot.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Building Topology Ontology (BOT) architecture: zones, elements"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/bot/"><img src="https://raw.githubusercontent.com/thompson-axiomata/bot/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Building Topology Ontology (BOT), vocabulary"></a></p>
 
@@ -114,4 +118,3 @@ h.load(triples, mimeType)
         console.log(results) // log results to console
     });
 ```
-

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 725" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">Building Topology Ontology (BOT) architecture</title>
+<desc id="d">Zones: Zone, Site, Building, Storey, Space; Elements: Element, Interface</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Building Topology Ontology (BOT)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">How the parts of a building fit together</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">8 classes · 15 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Zones</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Nested spaces</text>
+<rect x="24" y="459.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="459.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="493.0" font-size="18" fill="#23617a" font-weight="700">Elements</text>
+<text x="46.0" y="516.0" font-size="13" fill="#4c5d69" font-weight="400">What zones contain and</text>
+<text x="46.0" y="534.0" font-size="13" fill="#4c5d69" font-weight="400">share</text>
+<path d="M1566.0 308.0L1566.0 441.5Q1566.0 450.5 1557.0 450.5L723.0 450.5Q714.0 450.5 714.0 441.5L714.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1270.0 308.0L1270.0 441.5Q1270.0 450.5 1261.0 450.5L723.0 450.5Q714.0 450.5 714.0 441.5L714.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M974.0 308.0L974.0 441.5Q974.0 450.5 965.0 450.5L723.0 450.5Q714.0 450.5 714.0 441.5L714.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M346.0 308.0L346.0 441.5Q346.0 450.5 355.0 450.5L705.0 450.5Q714.0 450.5 714.0 441.5L714.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1638.0 308.0L1638.0 327.5Q1638.0 336.5 1629.0 336.5L1351.0 336.5Q1342.0 336.5 1342.0 327.5L1342.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1638.0 308.0L1638.0 327.5Q1638.0 336.5 1629.0 336.5L1351.0 336.5Q1342.0 336.5 1342.0 327.5L1342.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1306.0 308.0L1306.0 327.5Q1306.0 336.5 1297.0 336.5L1019.0 336.5Q1010.0 336.5 1010.0 327.5L1010.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1306.0 308.0L1306.0 327.5Q1306.0 336.5 1297.0 336.5L1019.0 336.5Q1010.0 336.5 1010.0 327.5L1010.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M938.0 308.0L938.0 356.0Q938.0 365.0 929.0 365.0L391.0 365.0Q382.0 365.0 382.0 356.0L382.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M938.0 308.0L938.0 356.0Q938.0 365.0 929.0 365.0L391.0 365.0Q382.0 365.0 382.0 356.0L382.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1602.0 308.0L1602.0 356.0Q1602.0 365.0 1593.0 365.0L1055.0 365.0Q1046.0 365.0 1046.0 356.0L1046.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1602.0 308.0L1602.0 356.0Q1602.0 365.0 1593.0 365.0L1055.0 365.0Q1046.0 365.0 1046.0 356.0L1046.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1530.0 308.0L1530.0 413.0Q1530.0 422.0 1521.0 422.0L463.0 422.0Q454.0 422.0 454.0 413.0L454.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1530.0 308.0L1530.0 413.0Q1530.0 422.0 1521.0 422.0L463.0 422.0Q454.0 422.0 454.0 413.0L454.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1234.0 308.0L1234.0 384.5Q1234.0 393.5 1225.0 393.5L427.0 393.5Q418.0 393.5 418.0 384.5L418.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1234.0 308.0L1234.0 384.5Q1234.0 393.5 1225.0 393.5L427.0 393.5Q418.0 393.5 418.0 384.5L418.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M678.0 308.0L678.0 327.5Q678.0 336.5 687.0 336.5L808.0 336.5Q817.0 336.5 817.0 345.5L817.0 479.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M678.0 308.0L678.0 327.5Q678.0 336.5 687.0 336.5L808.0 336.5Q817.0 336.5 817.0 345.5L817.0 479.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="1440.6" y="325.5" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1490.0" y="341.0" font-size="13" fill="#8a4315" text-anchor="middle">has building</text>
+<rect x="1115.5" y="325.5" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1158.0" y="341.0" font-size="13" fill="#8a4315" text-anchor="middle">has storey</text>
+<rect x="621.0" y="354.0" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="660.0" y="369.5" font-size="13" fill="#8a4315" text-anchor="middle">has space</text>
+<rect x="1271.2" y="354.0" width="105.7" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1324.0" y="369.5" font-size="13" fill="#8a4315" text-anchor="middle">adjacent zone</text>
+<rect x="939.1" y="411.0" width="105.7" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="426.5" font-size="13" fill="#8a4315" text-anchor="middle">adjacent zone</text>
+<rect x="773.1" y="382.5" width="105.7" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="826.0" y="398.0" font-size="13" fill="#8a4315" text-anchor="middle">adjacent zone</text>
+<rect x="701.5" y="325.5" width="91.9" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="747.5" y="341.0" font-size="13" fill="#8a4315" text-anchor="middle">has element</text>
+<rect x="578.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M578.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="590.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Zone</text>
+<text x="802.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="590.0" y="250.0" font-size="13.5" fill="#19242d" >has element</text>
+<text x="590.0" y="271.0" font-size="13.5" fill="#19242d" >has 3D model</text>
+<text x="590.0" y="292.0" font-size="13.5" fill="#19242d" >has building</text>
+<rect x="1466.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1466.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1478.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Site</text>
+<text x="1690.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1478.0" y="250.0" font-size="13.5" fill="#19242d" >has zero point</text>
+<text x="1478.0" y="271.0" font-size="13.5" fill="#19242d" >has building</text>
+<text x="1478.0" y="292.0" font-size="13.5" fill="#19242d" >adjacent zone</text>
+<rect x="1170.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1170.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1182.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Building</text>
+<text x="1394.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1182.0" y="250.0" font-size="13.5" fill="#19242d" >has storey</text>
+<text x="1182.0" y="271.0" font-size="13.5" fill="#19242d" >adjacent zone</text>
+<text x="1182.0" y="292.0" font-size="13.5" fill="#19242d" >contains zone</text>
+<rect x="874.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M874.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="886.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Storey</text>
+<text x="1098.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="886.0" y="250.0" font-size="13.5" fill="#19242d" >has space</text>
+<text x="886.0" y="271.0" font-size="13.5" fill="#19242d" >adjacent zone</text>
+<text x="886.0" y="292.0" font-size="13.5" fill="#19242d" >contains zone</text>
+<rect x="282.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M282.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="294.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Space</text>
+<text x="506.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="294.0" y="250.0" font-size="13.5" fill="#19242d" >adjacent zone</text>
+<text x="294.0" y="271.0" font-size="13.5" fill="#19242d" >contains zone</text>
+<text x="294.0" y="292.0" font-size="13.5" fill="#19242d" >intersects zone</text>
+<rect x="691.0" y="479.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 489.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="502.0" font-size="15" fill="#fff" font-weight="700">Element</text>
+<text x="915.0" y="502.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="703.0" y="533.0" font-size="13.5" fill="#19242d" >has sub-element</text>
+<text x="703.0" y="554.0" font-size="13.5" fill="#19242d" >has 3D model</text>
+<text x="703.0" y="575.0" font-size="13.5" fill="#19242d" >has simple 3D model</text>
+<rect x="1057.0" y="479.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 489.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="502.0" font-size="15" fill="#fff" font-weight="700">Interface</text>
+<text x="1281.0" y="502.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1069.0" y="533.0" font-size="13.5" fill="#19242d" >interface of</text>
+<text x="46.0" y="649.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 645.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="649.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 645.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="649.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="649.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 669.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="697.0" font-size="13" fill="#4c5d69" >Source: BOT, W3C Linked Building Data Community Group</text>
+<text x="1712.0" y="697.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>
