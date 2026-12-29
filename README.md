@@ -4,6 +4,16 @@
 
 0.3.2 · 2020-09-18 · W3C Linked Building Data Community Group. BOT vocabulary from the community group. [Publisher source](https://w3c-lbd-cg.github.io/bot/bot.ttl)
 
+<p align="center"><a href="https://thompson-axiomata.github.io/bot/"><img src="https://raw.githubusercontent.com/thompson-axiomata/bot/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Building Topology Ontology (BOT), vocabulary"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/bot/) · 7 classes, 15 properties |
+| **Persistent IRI** | <https://w3id.org/bot#> ([W3ID](https://w3id.org/)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/bot> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/bot/> |
+| **License** | [CC BY 1.0](https://raw.githubusercontent.com/w3c-lbd-cg/bot/master/bot.ttl) |
+
 Locate a space on a storey and compare spatial containment with equipment connectivity.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [w3c-lbd-cg/bot](https://github.com/w3c-lbd-cg/bot) at [`43e6432dc4`](https://github.com/w3c-lbd-cg/bot/commit/43e6432dc4320274e2022b7d94d1cc7ecce8009f). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/bot/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=bot">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=bot">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=bot">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=bot">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=bot">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=bot">Book a call</a></p>
 
 ---
 
