@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [w3c-lbd-cg/bot](https://github.com/w3c-lbd-cg/bot) at [`43e6432dc4`](https://github.com/w3c-lbd-cg/bot/commit/43e6432dc4320274e2022b7d94d1cc7ecce8009f). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [w3c-lbd-cg/bot](https://github.com/w3c-lbd-cg/bot) at [`43e6432dc4`](https://github.com/w3c-lbd-cg/bot/commit/43e6432dc4320274e2022b7d94d1cc7ecce8009f). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
